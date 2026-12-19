@@ -45,8 +45,48 @@ Unmarked design details outside the register are proposals unless they directly 
 | D14 | Meaningful, recoverable deterioration after long absences | Recover previously attained condition at twice the regular rate. Preserve long-term accomplishments. Exact thresholds and ad-based bypass remain unresolved. |
 | D15 | Full-screen reactive 3D home with native expandable sheets | Scene changes automatically. Players can inspect, select and customize without walking an avatar around. |
 | D16 | Apartment customization within predefined positions | Choose upgrades, furniture styles and compatible placements. No arbitrary object positioning or physics editor. |
-| D17 | First substantial arc targets roughly 90 days of consistent use | Divide into smaller monthly chapters. Initial launch can deliver month one with a credible plan for months two and three. Avoid calendar locks and overdue story debt. |
+| D17 | First substantial arc targets roughly 90 days of consistent use | Divide into smaller monthly chapters. D52 requires all chapters ready at launch. Avoid calendar locks and overdue story debt. |
 | D18 | iOS first, production quality, sustainable subscription business | Explore optional cosmetics and character sales. No multiplayer in V1. Validate willingness to pay and recurring content costs. |
+| D19 | Progressive reveal with a reclaimed city as the dominant visual identity | Begin grounded. Greenery, inhabited rooftops and repaired infrastructure dominate. Keep early supernatural signs subtle and open to interpretation. D23 sets the eventual ceiling. The cause remains open. |
+| D20 | Ordinary survivor and former messenger | A delivery explains the notebook and rooftop. One shared history across presets. |
+| D21 | Original fictional city with global architectural influences | Give districts a coherent local identity. Name still provisional. |
+| D22 | Start isolated, discover small communities, then wider settlements and factions | Introduce people gradually. No faction management required in V1. |
+| D23 | Enhanced human to extraordinary abilities with selective spectacular exceptions | Preserve subtle beginnings and human identity. No requirement for transformations in Season One. |
+| D24 | Consistent goal tracking comes first. Keep setup and story light | Reach a real goal quickly. Progress the avatar and world through ordinary logging. Finish planning the 90-day V1 story before asset production. |
+| D25 | Moderate deterioration after prolonged inactivity | Current stats and active XP can fall by at most 25%. Preserve lifetime mastery, records, completed achievements, possessions and companions. Recover losses at 2× up to the prior peak, then resume normal gains. |
+| D26 | Hybrid XP | Reward planned commitments, effort with diminishing returns, and weekly consistency. Develop specialized attributes through relevant activities. Exact weights remain open. |
+| D27 | Protected level milestones | Every fifth overall level reached becomes a permanent floor. Inactivity can reduce intervening levels within D25 limits. Recovery runs at 2× to the previous peak. |
+| D28 | Seven primary attributes with specialized subskills | Show Strength, Endurance, Intelligence, Focus, Wisdom, Vitality and Discipline on the character overview. Open each attribute for specialization details. |
+| D29 | Earnable, interchangeable classes | Activities unlock classes permanently. Players choose any earned class, with distinctive poses, abilities, animations and cosmetic details. No onboarding choice or mandatory class for the main story. |
+| D30 | All seven classes at V1 launch | Vanguard, Architect, Monk, Ranger, Strategist, Guardian and Polymath are standard earnable classes. No secret or deferred classes in this roster. |
+| D31 | Hybrid class benefits | Equipped classes offer distinctive mission approaches, signature abilities, modest passive bonuses and exclusive cosmetic progression. No class bonus increases real-world activity XP. Every main mission retains a class-independent route. |
+| D32 | Hybrid class unlocks | Meet attribute and consistency requirements, then experience a distinct awakening event for each class. Unlocks are permanent. Exact thresholds and rewards remain open. |
+| D33 | Essential V1 avatar customization | Four face presets, six hairstyles, six skin tones, two body frames, two starting physiques, preset eye and hair colors, basic facial hair, complete outfits and limited accessories. Share one skeleton and compatible body geometry wherever feasible. Expand presets later. |
+| D34 | Six independent visual regions in V1 | Shoulders, chest, back, arms, legs and core develop according to logged movements. The workout catalog can track finer muscle detail independently. |
+| D35 | Six visual stages with gradual interpolation per region | Each region progresses independently from baseline through emerging, active, athletic, advanced and elite. Exact thresholds and timing remain open. |
+| D36 | Full non-physical progression | Show growth through the environment, survivor behavior, wearables and tools. Advanced attributes gradually reveal supernatural manifestations at significant milestones. Keep everyday Home behavior grounded. |
+| D37 | Hybrid rooftop progression | Story milestones transform the home, relevant activities develop stations, and players spend earned resources on optional furniture, equipment and customization at predefined positions. |
+| D38 | Season One ends at Stage 4, Comfortable Apartment | Progress from Survival Camp through Basic Shelter and Established Base. Reserve Luxury Rooftop and Sanctuary housing for later seasons. |
+| D39 | Cinematic hybrid Home camera | An elevated wide view opens into predefined close views when players tap stations. Use smooth transitions and contextual survivor actions. Preserve direct logging and avoid free roaming. |
+| D40 | Twelve progressively unlocked V1 stations | Start with simple essentials. Achievements, shelter upgrades and story milestones unlock additional interactions. All tracking stays accessible from day one. |
+| D41 | Three V1 resources | Earn scrap from missions and achievements for furniture, construction and equipment. Discover blueprints to unlock designs. Earn energy through real activities for optional expeditions and side missions only. |
+| D42 | Activity-linked expeditions only in V1 | Completing a linked real activity resolves the expedition. Workouts, focus sessions, ordinary habits and manual entries qualify. No idle countdown or instant energy-only payout. |
+| D43 | Smart expedition assignment | Recommend an eligible expedition alongside the next activity. Players can accept, change, ignore or assign immediately after logging. Show the energy cost and require explicit acceptance. Logging never depends on assignment. |
+| D44 | Seven-day trial, then monthly or annual Premium | Both plans cover Season One and all subsequent seasons while active. Annual access lasts one year per paid term. No Lifetime offer or permanent free tier. |
+| D45 | Automatic trial without payment authorization | Start seven free days on first use. No automatic charge or conversion. The player must explicitly purchase a plan to continue tracking and playing after expiry. |
+| D46 | Read-only access after expiry, with 30 days of protection | After trial or paid access ends, allow inspection of the avatar, rooftop, achievements and history. Suspend deterioration for 30 days. From day 31 apply ordinary inactivity rules while access remains expired. |
+| D47 | Accelerated seven-day Premium trial with optional future previews | Give full feature access, faster early progression through real actions and labeled previews of future avatar, housing, class and mission milestones. Previewing grants no rewards. |
+| D48 | Accelerated introductory chapter | Front-load meaningful earned milestones in First Light. Keep normal XP rates throughout trial and paid play. No login rewards, calendar gates or skipped story on expiry. |
+| D49 | India launch pricing target | ₹299 monthly or ₹1,999 annually. Validate locally. Set other storefronts separately using competition, costs and paid demand. |
+| D50 | Optional one-time cosmetic purchases | Premium includes a substantial earnable collection and all gameplay features and abilities. Extra outfits, character looks and housing themes are permanently owned and purely aesthetic. |
+| D51 | US launch pricing target | US$4.99 monthly or US$29.99 annually. Other storefronts beyond India and the US remain open. |
+| D52 | Complete Season One before public V1 launch | Bundle introductory content and progressively download later chapter assets. All roughly 90 days of story must be finished, tested and available at launch. No calendar locks. |
+| D53 | Smart chapter downloads | Automatically preload upcoming chapters over Wi-Fi. Require permission before cellular downloads. Offer Download All for offline access to the full season. |
+| D54 | Optional accounts with automatic cloud backup and device migration | Start locally without registration. Offer Sign in with Apple and Google Sign-In (OAuth 2.0 / OpenID Connect). Continuous multi-device synchronization is outside V1. |
+| D55 | Selective encrypted cloud backup | After consent, automatically back up game progress, goals and routines. Workout history, study history, nutrition and private journal entries each require separate opt-in. Exclude HealthKit-derived records by default pending privacy review. |
+| D56 | Account-based recovery for V1 | Sign in with the linked Apple or Google account to recover an encrypted cloud backup. AFTERLIGHT manages encryption keys. No personal recovery key or end-to-end encryption in V1. |
+| D57 | Adaptive hybrid navigation | Floating Home dock for Home, Activities, Missions, Character and Journey. Use expandable native activity sheets and standard iOS navigation for details. Hide the dock during immersive scenes and active sessions. |
+| D58 | Adaptive cinematic Home with balanced default | Show portrait, level, XP, today’s progress, next activity and dock by default. Adapt for active sessions, completion, rest and return. |
 
 **Name.** AFTERLIGHT is the current project and document name. App Store, domain and trademark clearance remain open. The proposed public line is “Rebuild your world. One day at a time.”
 
@@ -79,25 +119,30 @@ See Appendix A for the complete earlier research, direct sources, Indian prices,
 
 ### Business model and experiments
 
-PROPOSED — Free core logging, original starter avatars, essential progression, first chapter, history, recovery, privacy, export and basic accessibility. Premium possibilities include additional narrative content, rooms, deeper comparisons, animation packs and wardrobe. Preserve an earned route through the promised main narrative. Decide exactly where premium content starts before advertising a 90-day arc.
+**D44–45 · Access model.** Seven free days begin automatically on first use without a purchase prompt. Show the trial end date. After expiry, require explicit selection and purchase of monthly or annual Premium. Both include all available story seasons during the paid term. A season released during the term becomes available immediately without a separate fee or extension of the term. Access ends at expiry unless renewed. Starter content is included during valid access.
 
-| Offer | Later India test | Notes |
-|---|---:|---|
-| Monthly | ₹249 | Earlier fitness-only test was ₹199 |
-| Annual | ₹1,799 | Earlier ₹1,499 scenario remains in the archive |
-| Character | ₹199–499 | Cosmetic only |
-| Clothes | ₹99–299 | Show compatibility first |
-| Apartment | ₹299–699 | Style variants for earned upgrades |
-| Seasonal collection | ₹399–799 | Later if content production is sustainable |
+**D46 · Expiry.** Protection begins when access actually ends, including after cancellation at the end of a paid term. No logging or new progression while expired. Export, deletion and purchase restoration remain available. Restoring purchases and recovering a journal remain separate operations. Exclude the protected interval from deterioration calculations. After 30 full days resume the ordinary schedule, grace rules, 25% cap and five-level floors without retroactive losses or an extra payment penalty. Renewal restores logging. Recover any losses through activity at 2× to the previous peak.
 
-The earlier international hypothesis was US$4.99 monthly or US$29.99 yearly. A standalone ₹499 chapter can test ownership preference. Start with a limited storefront. Show the full renewal amount, free path, restore and cancellation information. Avoid selling XP, discipline, energy, recovery or favorable mission odds. The owner proposed a long rewarded ad to skip recovery. The counterargument is that it rewards screen time and creates an incentive to make recovery unpleasant. OPEN, default to no ads until resolved.
+**D47 · Trial.** Keep earned milestones and apply D46 at expiry. Full feature access respects earned unlocks. Preview examples never alter the journal, inventory or story. **D48** accelerates First Light through frequent early rewards. The trial clock determines access only. Continue unfinished milestones after purchase without resetting or replaying grants. D14 recovery remains separate.
 
-At ₹1,799 annually, 1,000 active annual subscriptions represent about ₹1,49,917 monthly gross equivalent. About 3,336 annual subscriptions reach ₹5 lakh monthly equivalent before fees, taxes, refunds, churn, content, support or acquisition. At an illustrative 2% all-annual conversion this would take about 166,800 installs before churn. Annual cash receipts differ from recognized monthly revenue. Use realized renewal cohorts and artist cost per release before scaling paid acquisition.
+**D49 · India.** ₹299 monthly or ₹1,999 billed annually. Save ₹1,589 against twelve monthly payments. See [international pricing research](INTERNATIONAL-PRICING.md) for provisional tests.
+
+**D50–51 · US and cosmetics.** US$4.99 monthly or US$29.99 billed annually saves US$29.89 against twelve monthly payments. Cosmetics remain owned and restorable after expiry. D46 still limits interaction to read-only until access resumes. No sold abilities, class unlocks or stat bonuses.
+
+**Open.** Other storefront prices, milestone thresholds, cosmetic catalog and item prices.
+
+**Commercial test.** Measure first-week use, conversion and renewals by plan. Compare revenue with content and support costs. Avoid selling XP, recovery, energy and mission odds. Recovery ads remain unresolved, default off.
 
 Recruit in permitted communities and local gyms or study groups, initially including Gurugram and remote English-speaking iPhone users. Compare a short training transformation, a late-night desk restoration and a mixed week. Offer optional private previews of a shareable 15-second recap. The default share contains the fictional world only. Validate the audience before treating India as the only market or iOS as the permanent platform boundary.
 
 <a id="world"></a>
 ## 3. World bible and narrative
+
+**DECIDED · D19.** Nature reclaiming a modern city defines everyday life. Progress is visible in places people make habitable again. Strange events begin at the edge of perception. Preserve D07’s ambiguity.
+
+**D20–24 · Season One planning.** An ordinary messenger begins alone in a fictional city with its own mix of global influences. Contact expands from one person to small communities. Larger factions and exceptional powers can develop later. See [the compact season outline](WORLD-AND-STORY.md). Month labels describe progression within the launch season.
+
+**D25 · Lapses.** Moderate deterioration applies to current stats and active XP. Grace, timing, evidence of absence and category scope remain open.
 
 ### Season one — The Signal
 
@@ -105,7 +150,7 @@ PROPOSED — Seven years after a mysterious collapse, isolated survivors inhabit
 
 Restore a shelter, trace the transmission and reconnect survivors. Keep the cause of the catastrophe uncertain. Biological origins appeared in an early pitch. The player's extraordinary abilities must remain ambiguous even if characters speculate about the infection. Reveal clues through recovered messages, changing surroundings and unusual feats.
 
-| Story beat | Place | Objective | Proposed release |
+| Story beat | Place | Objective | Proposed pacing |
 |---|---|---|---|
 | Prologue | Rooftop | Create a sanctuary and witness the light | Month 1 |
 | 1. First Light | Apartment building | Restore power | Month 1 |
@@ -116,9 +161,13 @@ Restore a shelter, trace the transmission and reconnect survivors. Keep the caus
 | 6. Sanctuary | Hospital | Establish a settlement | Month 3 |
 | 7. The Signal | Broadcast tower | Investigate the source and open the next mystery | Month 3 |
 
-Potential bosses include the Warden in the basement, the Echo in the metro, the Collector in a shopping district, the Behemoth near industrial machinery and the Shepherd at the tower. These are candidates. If the first release ends before the basement, use a rooftop encounter or move the first boss to the next release. Do not silently commission all five.
+Potential bosses include the Warden in the basement, the Echo in the metro, the Collector in a shopping district, the Behemoth near industrial machinery and the Shepherd at the tower. These are candidates. Do not silently commission all five.
 
 ### Shelter and world state
+
+**D37 · Hybrid progression.** Apply major story transformations and activity-driven station improvements automatically. Preserve compatible player-selected furnishings. Grant essential story functions even if the player saves all resources. Example — First Light restores power, study adds a circuit chart, and the player can spend scrap on a workbench or keep the crate.
+
+**D38 · Housing sequence.** Season One covers Survival Camp, Basic Shelter, Established Base and Comfortable Apartment. Days 1, 14, 45 and 90 are pacing examples only. Story milestones trigger the upgrades. Later release timing for Luxury Rooftop and Sanctuary remains open.
 
 | Area | Starting state | Developing state | Long-term reward |
 |---|---|---|---|
@@ -135,13 +184,17 @@ Potential bosses include the Warden in the basement, the Echo in the metro, the 
 
 The mirror compares previous selves. The wardrobe previews outfits. The balcony hosts reflection. A trophy wall and dated keepsakes connect milestones to actual weeks. A reader can live in a luxurious shelter without lifting. Specializations change the route, details and optional rewards.
 
+**D40 · Station roster.** Training area, study desk, kitchen, bedroom, garden, radio station, mirror, wardrobe, trophy wall, workshop, companion corner and balcony. The companion corner activates only after rescue. Keep appearance editing available before the wardrobe station unlocks. Specific triggers remain open.
+
+**D39 · Home camera.** Preserve the wide view for comparisons. Station inspection is optional. Keep a text alternative and a direct return to Home.
+
 Use predetermined camera views, modular furniture anchors, compatible item variants, occupancy rules and character interaction points. A desk upgrade must preserve seated animation alignment. Ambient changes include local daylight, seasons, rain, birds, moving cloth, distant infected silhouettes, rare transmissions, helicopters and city lights. Prefer local scripted weather over requiring location. Keep horror in selected missions with a skip or summary option. Test intensity, accessibility and rating before distribution.
 
 ### Character and companion
 
 Allow a self-inspired human or an independent fictional persona. V1 options include name, compatible body frame, face presets, skin tone, starting build, hair and color, eyes, facial hair and outfits. LATER — detailed sliders, body proportions, tattoos and richer accessories. Use original art and documented commercial rights. Real franchise characters such as Lucia and Jason and trending anime characters were early references, never cleared assets.
 
-Starter examples were Axel, Mira, Kai and Ren. Premium concepts were Dante, Nyx, Viktor and Raven. Contemporary, streetwear, manga-inspired, tactical, cyberpunk and gothic looks were explored. Treat these as naming and styling sketches. Prioritize a coherent survivor collection. Four initial presets were estimated. Final free/paid split is open.
+Starter examples were Axel, Mira, Kai and Ren. Premium concepts were Dante, Nyx, Viktor and Raven. Contemporary, streetwear, manga-inspired, tactical, cyberpunk and gothic looks were explored. Treat these as naming and styling sketches. Prioritize a coherent survivor collection. D33 fixes four face presets for launch. Named looks can reuse those faces. Final free/paid split is open.
 
 Switching looks changes appearance and compatible equipped clothes. It preserves ownership, mastery, condition, activity records, world, mission outcomes, achievements, recipes and companion. Remember outfits per preset. Use a fallback outfit if incompatible and retain the item. Decide whether historical shots display the original or current look. Preserve enough snapshot data for either.
 
@@ -170,7 +223,7 @@ Keep motivational lines rare. No guilt, pleading companion, constant congratulat
 
 ### Onboarding
 
-Target a meaningful first result within two minutes. Show a short skippable transformation. Ask about fitness, productivity, learning, mindfulness, healthier routines or a custom journey. Let the user choose a preset or customize. Recommend three to five commitments with editable targets, schedules, units and reminders. Never require the suggested gym or reading defaults. Demonstrate the consequence of one selected activity with a clearly marked preview. Do not save fake activity. Enter the rooftop, see the broadcast and reveal the next real action. Offer permissions only when the related feature is used. Delay commercial offers until value has been experienced.
+PROPOSED · Choose one goal and confirm an editable target and schedule. Start with a changeable default survivor. Open Home with the relevant action ready. Offer customization, more goals and permissions in context. Keep S01–09 as optional or combined states. No mandatory cinematic, account, demo record or paywall. Test whether a new player can start a real activity within 30 seconds. A timer start is not a completed goal.
 
 An optional alternative for existing users is a local review of up to 90 days of Hevy workout exports, producing a personal origin story. Show matched and unmatched exercises and units. Allow correction, cancellation and safe reimport. Provide equivalent newcomer and non-lifter experiences. Import is a proposed acquisition experiment, not a release dependency.
 
@@ -200,6 +253,8 @@ A returning lifter sees 18 kg per dumbbell × 8, adjusts if needed and confirms 
 
 Separate player level, permanent skill mastery, visible regional development, temporary condition and settlement reputation. A player can be intellectually specialized and reach the same overall level as a balanced player. Count a real action once toward general progression even when it grants multiple skill contributions. Derive Discipline from honoring plans, realistic weekly goals and returning after a setback. It cannot be logged as a standalone action.
 
+**D28 · Confirmed structure.** Seven primary attributes open into specialized subskills. Proposed examples include regional development under Strength and knowledge areas under Intelligence. Exact subskills and scoring remain open. Derive progress from existing logs without requiring extra check-ins.
+
 | Code | Skill | Representative activities | Visible consequence |
 |---|---|---|---|
 | STR | Strength | Resistance work, calisthenics | Regional development, lifting a gate |
@@ -211,6 +266,8 @@ Separate player level, permanent skill mastery, visible regional development, te
 | DIS | Discipline | Sustained adherence to one's own plan | Leadership, emblems, settlement milestones |
 
 These fictional attributes represent recorded investment. They do not measure actual intelligence, health or readiness. Use repeated active weeks for lasting mastery. Time off never deletes history. Completing all main chapters must not require maxing each attribute.
+
+**D26 · Proposed tuning.** Test 60% planned commitments, 25% effort and 15% weekly consistency as shares of a weekly XP budget. Compare equivalent adherence across schedules. Splitting a session into extra logs must not increase its payout. D27 sets the overall level floor.
 
 ### EXAMPLE balancing values
 
@@ -232,28 +289,42 @@ These are independent examples from brainstorming. Do not stack session, set, im
 
 Candidate next-level cost in XP is **50 + 8L + 0.4L²**, with L the current level. Round consistently. Costs at levels 1, 10, 20, 50 and 99 are 58.4, 170, 370, 1,450 and 4,762.4. Candidate mastery cap 100. The formula and sample gates have not been reconciled. Starting at 1, reaching 20 costs 3,458 XP before rounding. At 12 INT per study session, that takes 289 such sessions without other awards. A daily learner would miss the proposed 90-day window. Rebalance the curve, mission gates or awards in simulation before locking any of them.
 
-Test specialist equivalence with the earlier 345-point examples in STR/END/INT/FOC/WIS/VIT/DIS order. Athlete 85/65/20/35/15/55/70, engineer 12/20/85/75/40/43/70 and mixed 45/40/50/45/35/60/70. Overall level calculation remains open. An optional class can emerge from recent dominant skills, never permanently lock a player. Examples include Vanguard, Architect, Monk, Strategist, Wanderer, Sage, Champion, Visionary and balanced Polymath. Classes affect poses, scenes, style and approaches.
+Test specialist equivalence with the earlier 345-point examples in STR/END/INT/FOC/WIS/VIT/DIS order. Athlete 85/65/20/35/15/55/70, engineer 12/20/85/75/40/43/70 and mixed 45/40/50/45/35/60/70. Overall level calculation remains open.
+
+**D29 · Classes.** Earn through activity and equip by choice. Losing condition or changing survivors never removes an earned class. Switching leaves XP, skills, journal and story intact. Recent activity may suggest a class without auto-equipping it.
+
+**D30 · Launch roster and primary attributes.** Vanguard (STR/END), Architect (INT/FOC), Monk (WIS/DIS), Strategist (INT/WIS), Ranger (END/FOC), Guardian (STR/VIT), Polymath (balanced). Unlock thresholds, recommendations and individual effects remain open.
+
+**D32 · Proposed delivery.** Evaluate permanent attribute mastery and adherence to the player’s own plan. Offer the awakening after logging, with a skippable summary and replay. Award once even if interrupted. Architect INT 10, FOC 8 and 14 sessions is an untested example. Raw session count alone does not establish consistency.
+
+**D31 · Proposed implementation.** Use signature abilities inside authored approaches. Preview the benefit before selection and save the equipped class with the outcome. Switching later cannot stack bonuses or repeat rewards. Test passive benefits on optional expeditions first. A shared destination limits the number of separate scenes required.
 
 ### Regional avatar model
 
-The original six channels were shoulders, chest, back, arms, legs and core. Test splitting back into upper back and lats and separating glutes from legs to reach eight. Keep the exercise taxonomy independent of render channels. Candidate visual stages from 0–5 move from selected starting build through subtle, visible, developed, advanced and elite fictional forms. Blend within safe bounds. Preserve chosen frame, offer no-morph mode and separate temporary effects from underlying development.
+**D34 · Six independent regions.** For V1, combine lats and upper back into back, and glutes into legs. Keep the exercise taxonomy independent of render channels. D35 defines stages 0–5 as Baseline (selected build), Emerging, Active, Athletic, Advanced and Elite. Interpolate gradually between milestones for each region. Blend within safe bounds. Preserve chosen frame, offer no-morph mode and separate temporary effects from underlying development.
 
 | Movement | Example game contribution |
 |---|---|
 | Shoulder press | 65% shoulders, 25% arms, 10% core |
 | Bench press | 60% chest, 25% arms, 15% shoulders |
-| Pull-up | 50% lats, 30% arms, 20% upper back |
-| Squat | 60% legs, 30% glutes, 10% core |
-| Deadlift | 35% glutes, 35% legs, 30% back group |
+| Pull-up | 70% back, 30% arms |
+| Squat | 90% legs, 10% core |
+| Deadlift | 70% legs, 30% back |
 | Curl | 100% arms |
 
 Earlier alternatives included primary +2 and supporting +1 per working set, six points per region per session, twelve weekly and a first visual change after eight points on two separate occasions. These are competing models. Pick one after testing. Do not add the two together. Warmups remain in training history. Unknown movements need mapping. Extra sets, edits and imports cannot bypass caps. No UI should urge exercise just to fill an XP bar.
+
+**D36 · Non-physical development.** Everyday growth should remain readable without effects. Respect the player’s outfit choices and D33’s limited accessory scope. Specific tools, animations, manifestations and unlock thresholds are proposals.
 
 For intellectual parity, test a desk evolution at INT 1/5/10/15/20/30/40/50/65/80/100 covering notebook, reading corner, repaired radio, laptop, electronics bench, workstation, drone station, research lab, automation, unusual technology and a landmark facility. Where an item is also a story prerequisite, provide a general route to the basic item and make the skill version an enhancement.
 
 ### Condition, absence and recovery
 
 Permanent — lifetime progress, achieved mastery, equipment, purchases, rescued companions, milestones, historical snapshots and completed chapters. Temporary — condition, recent movement effects, momentum, dust, lights and active bonuses. Daily — current commitments and reactions.
+
+**D27 · Level floor.** Protect level 1 until level 5, then the highest multiple of five earned. Proposed calculation — stop active XP loss at the higher of 75% of pre-lapse XP and the XP threshold for the protected level. Level 28 can fall no lower than 25 and may stop higher. Level 30 stays at least 30. Restore lost XP at 2× until the previous peak, then apply ordinary gains. No second level penalty or duplicate milestone awards.
+
+D25 example — Strength 80 and active XP 1,000 can fall no lower than 60 and 750 from absence alone. Apply the cap to the total decline, including any effect of XP on stats. Never compound it on a reduced balance.
 
 EXAMPLE — mastery 80 and condition 90% can display an effective value of 72. Base main mission eligibility on achieved mastery so that one absence cannot relock an earned chapter. Use temporary condition for presentation or optional advantages. Earlier candidate thresholds were 1–2 missed planned commitments without penalty, 3–5 fading effects, 6–10 small loss, 11–20 noticeable loss, then a maximum 25% penalty. Apply only after a meaningful absence, per scheduled category. Normalize for plan frequency. Never count ten unchecked tasks on one day as ten absent days. Rest, illness, injury, vacation, unconfigured habits, missing permission or missing data alone cannot trigger a penalty. Exact absence evidence and grace window remain OPEN.
 
@@ -267,11 +338,13 @@ Return sequence — open the curtains, restart a generator, offer one achievable
 | Resource | Source | Purpose |
 |---|---|---|
 | XP | Qualifying real actions | General and specialized mastery |
-| Energy | Capped commitment completion | Proposed cost for repeatable expeditions |
-| Scrap | Exploration and discoveries | Equipment and fixed shelter upgrades |
-| Blueprints | Story and milestones | New craftable options and technology |
+| Energy | Real-world activity completion | Optional expeditions and side missions only |
+| Scrap | Missions and achievements | Furniture, construction and equipment |
+| Blueprints | Story milestones and discoveries | Unlock upgrade designs |
 
-The early concept charged 30 energy for missions such as hospital exploration. The later recommendation removes energy from main story gates to avoid stacking costs. OPEN for confirmation. Default to story prerequisite plus general progress plus any qualifying route. Keep side and mastery missions specialized, bosses chapter-based, companion quests milestone-based, seasonal events accessible, secret discoveries optional and energy out of the store.
+**D41.** XP measures progression separately. Main missions never require energy, directly or through mandatory side trips. Costs, caps and earning rates remain open. Default to story prerequisite plus general progress plus any qualifying route. Keep side and mastery missions specialized, bosses chapter-based, companion quests milestone-based, seasonal events accessible, secret discoveries optional and energy out of the store.
+
+**D42–43 · Proposed settlement.** Starting or saving an activity alone never authorizes spending. Before logging, offer one-tap acceptance with a visible cost. Reserve energy only on acceptance and release it on cancellation. Resolve once on qualifying completion. For an unassigned activity, save the log and XP first, then offer an optional immediate assignment. Confirm cost and grant loot once without re-awarding XP. Prevent a second expedition on the same completion.
 
 ### Proposed mission state machine
 
@@ -313,7 +386,7 @@ Other encounter sketches include a pharmacy where players can break in, disable 
 | Character | Level, condition, physique, current and past looks, equipment and store |
 | Journey | Activity history, statistics, milestones, transformations and weekly scenes |
 
-Five destinations are proposed. Test a persistent bar against contextual navigation. Settings live in profile. Portrait, level and XP top left, resource summary top right, character and safe touch targets centrally, occasional dialogue with room for Dynamic Type. Native bottom sheet has collapsed world, half-height priorities and full management. A logging shortcut remains usable before assets load. Provide still imagery and text for reduced motion, VoiceOver labels, captions, haptic and sound controls, adequate contrast, no color-only status and a quiet logging mode.
+**D57 · Adaptive navigation.** Use a floating five-destination dock on Home, expandable native activity sheets and standard iOS navigation in detail views. Hide the dock during immersive scenes and active sessions. Settings live in profile. Portrait, level and XP top left, today’s progress top right, character and safe touch targets centrally, occasional dialogue with room for Dynamic Type. Native bottom sheet has collapsed world, half-height priorities and full management. A logging shortcut remains usable before assets load. Provide still imagery and text for reduced motion, VoiceOver labels, captions, haptic and sound controls, adequate contrast, no color-only status and a quiet logging mode.
 
 Timeline candidates — day one, seven, thirty and ninety days ago, now and peak. Tap any region or attribute for its source activities. A deleted record must not expose private history through a stale snapshot. Use privacy-safe optional exports.
 
@@ -331,7 +404,7 @@ Art direction — contemporary concrete, oxidized steel, weathered leather and f
 | Signal blue | #79B9CC | Technology |
 | Anomaly violet | #9576D5 | Rare effects |
 
-Check contrast on actual backgrounds. Typography, iconography, final palette and screen layouts remain open. No concept has been approved yet.
+Check contrast on actual backgrounds. See [first asset brief](ASSET-BRIEF.md) for delegated design defaults and D58 layout. Final artwork awaits review.
 
 <a id="architecture"></a>
 ## 8. Technical architecture — proposed reference design
@@ -387,7 +460,7 @@ The second diagram is an eventual online topology. A solo offline user can compl
 | Integrations | HealthKit, ActivityKit, WidgetKit, local notifications | Optional, narrowly permissioned, manual fallback. Watch app later if needed. |
 | Business rules | Deterministic Swift modules with versioned data definitions | No scene or remote content directly mutates XP. No generative service needed. |
 | Commerce | StoreKit 2 verified transactions and entitlement updates | RevenueCat optional for multi-platform support. Grant entitlements in exactly one place. |
-| Online | Sign in with Apple, TypeScript, Node.js, small modular HTTP service, PostgreSQL | Add accounts only with a concrete sync or service need. No initial microservices or multiplayer backend. |
+| Online | Apple and Google sign-in, TypeScript, Node.js, small modular HTTP service, PostgreSQL | Optional backup and restore under D54. No initial microservices or multiplayer backend. |
 | Delivery | Bundled starter assets, later Cloudflare R2 and CDN, APNs | Cache verified content. A failed manifest cannot block the core logger. |
 
 ### Modules and responsibility
@@ -448,13 +521,19 @@ A scene timeline controls camera, character clips, prop attachment, blend weight
 
 ### Online, sync and operations
 
-Start from a private local journal. If online features are approved, the API owns account links, entitlement verification where needed, asset manifests, deletion requests and later challenge settlement. Store shared data in Postgres with per-player authorization, constraints and transaction logs. Separate storage for health-sensitive records would need an explicit approved policy. Do not sync raw activity by default. Prefer content IDs or minimal opted-in manual commitments for later social play.
+**D55 · Backup scope.** Include avatar, progression, housing, inventory, missions, achievements, goals and routine configurations after backup consent. Optional history categories default off. Exclude private notes from routine templates and game snapshots unless separately authorized. HealthKit provenance overrides category opt-ins pending review. Proposed restore behavior preserves earned progression independently of omitted logs and identifies gaps without treating them as missed commitments. Removal of previously backed-up categories remains open.
 
-For approved sync, queue local changes durably, resume with cursors, deduplicate request IDs, process tombstones and preserve conflicts instead of silently overwriting activity. Offline devices cannot grant duplicate shared rewards. Rate-limit shared endpoints, validate access on every resource, keep credentials in Keychain or server secret storage and never trust client-reported competitive totals. If the service is offline, keep the journal, timer and bundled story usable.
+**D56 · Recovery.** Explain service-managed encryption before backup consent. Restore only a backup belonging to the authenticated account. Signing in cannot recover guest-only records or excluded categories. Preview before replacing local data. Purchase restoration remains separate.
+
+**D54 · Proposed safeguards.** Offer automatic backup as an explicit opt-in. Preserve the guest journal on sign-in or cancellation. Verify provider ID tokens on the server and key identities by provider and stable subject. Never merge accounts on email alone. Review existing backups before replacing either copy. Keep purchase restoration separate. See [Google identity guidance](https://developers.google.com/identity/siwg/best-practices) and [iOS backend verification](https://developers.google.com/identity/sign-in/ios/backend-auth).
+
+Start from a private local journal. The proposed API owns account links, entitlement verification where needed, asset manifests, deletion requests and later challenge settlement. Store shared data in Postgres with per-player authorization, constraints and transaction logs. Separate storage for health-sensitive records would need an explicit approved policy. Do not sync raw activity by default. Prefer content IDs or minimal opted-in manual commitments for later social play.
+
+For possible post-V1 sync, queue local changes durably, resume with cursors, deduplicate request IDs, process tombstones and preserve conflicts instead of silently overwriting activity. Offline devices cannot grant duplicate shared rewards. Rate-limit shared endpoints, validate access on every resource, keep credentials in Keychain or server secret storage and never trust client-reported competitive totals. If the service is offline, keep the journal, timer and bundled story usable.
 
 Deliver signed or otherwise integrity-verified manifests with asset version, supported app version, size, dependencies and checksums. Download to staging, verify, switch atomically and retain the last good set. Keep starter content bundled. Allow cache eviction without deleting progression. No executable updates through content packs. Pin mission definitions during an encounter.
 
-Privacy default — granular opt-in, read-only HealthKit first, clear fitness purpose, local manual alternatives and no sale or advertising use of health data. Keep personal health information out of iCloud sync and backups. Provide reviewed local export, protected backup and tested recovery with clear limits for app deletion. Respect deletion across caches, derived views and synced records. If accounts exist support in-app deletion. Recheck applicable health, intellectual property, subscription, content rating, privacy and user-generated content requirements before launch. Apple reference links are in Appendix A. A store subscription restore alone will not restore a lost local character.
+Privacy default — granular opt-in, read-only HealthKit first, clear fitness purpose, local manual alternatives and no sale or advertising use of health data. Keep personal health information out of iCloud sync and backups. Provide reviewed local export, protected backup and tested recovery with clear limits for app deletion. Respect deletion across caches, derived views and synced records. Support in-app account deletion. Recheck applicable health, intellectual property, subscription, content rating, privacy and user-generated content requirements before launch. Apple reference links are in Appendix A. A store subscription restore alone will not restore a lost local character.
 
 <a id="production"></a>
 ## 9. Art pipeline, feasibility and production budget
@@ -475,7 +554,7 @@ Privacy default — granular opt-in, read-only HealthKit first, clear fitness pu
 | Download | Aim below 200 MB initially, downloadable additional environments |
 | Responsiveness | Saved set acknowledgement under 100 ms, prefilled confirmation under two seconds, no network dependency |
 | Device test | Sustained 20-minute session on oldest supported iPhone plus recent device, Low Power Mode, background and thermal checks |
-| Character production | One skeleton, two frames, four presets, 6–8 outfits, 6–8 regional controls, 20–30 clips. Earlier concept estimated 15–25 clips |
+| Character production | Shared skeleton where feasible, two frames, two starting physiques, four faces, six hairstyles, six skin tones, 6–8 proposed complete outfits, six regional controls, 20–30 clips. Earlier concept estimated 15–25 clips |
 | World production | One main rooftop, two secondary mission sets, 15–20 staged improvements |
 | Game content | 10–15 initial story missions, 8–12 repeatable templates, one candidate boss, up to one earned companion |
 | Tracking content | 30–50 habit templates, 40–60 exercises, approximately 30–50 achievements |
@@ -495,8 +574,8 @@ All quantities are planning hypotheses. Measure artist-hours per outfit, environ
 | 4. Balance and detailed PRD | Versioned rule tables, mission graph, interactions, schema and release plan | All representative profiles can advance through a 90-day simulation |
 | 5. First integrated build | Onboarding, one workout, one study timer, one lightweight habit, one earned shelter change and one branching mission | All flows work offline, can be corrected and survive interruption |
 | 6. TestFlight | Reliable logging, condition and return, full first chapter, optional imports and food | Instrumented four-week comparison, accessibility and restore tests |
-| 7. Public V1 | Month-one narrative, App Store materials, support, ethical commerce, privacy controls and content calendar | Usability, rights, restore, payment, reliability and delivery gates pass |
-| 8. Sustain | Remaining first arc, repeatable discoveries, cosmetics and considered expansions | Repeat value, sustainable art costs and paid retention |
+| 7. Public V1 | Complete Season One including downloadable chapters, App Store materials, support, ethical commerce, privacy controls and content calendar | Usability, rights, restore, payment, reliability and delivery gates pass |
+| 8. Sustain | Future seasons, repeatable discoveries, cosmetics and considered expansions | Repeat value, sustainable art costs and paid retention |
 
 **Next visual boards in order** — day-one rooftop, six-month rooftop from the same camera, human presets with wardrobe and transformations, infected and supernatural mood, iOS home and sheets, workout logger, focus experience, character attributes and timeline, mission eligibility and approaches. Use two matched lifestyles so workout and intellectual progress have equal creative weight. No such boards have been produced yet.
 
@@ -510,7 +589,7 @@ Adapt the original 12-person concept test, 15-person two-week manual trial and a
 
 | ID | Required test |
 |---|---|
-| T01 | With no gym, wearable, health permission or purchases, complete each critical story branch through an attainable alternative. Repeat for a lifter, a reader, a meditation-focused user and a mixed plan. |
+| T01 | With valid access but no gym, wearable, health permission or extra purchases, complete each critical story branch through an attainable alternative. Repeat for a lifter, a reader, a meditation-focused user and a mixed plan. |
 | T02 | Use one routine, multiple weekly schedules, overnight training, travel and a paused week. Check fair progression, no missed-day inflation and no story gates requiring unhealthy volume. |
 | T03 | Save two identical sets, undo one, change units and import the same workout twice. Verify only valid sets remain and attendance is singular. |
 | T04 | Lock, terminate, change timezone and resume a 25-minute session. Confirm no repeated award or lost elapsed work. |
@@ -522,15 +601,16 @@ Adapt the original 12-person concept test, 15-person two-week manual trial and a
 | T10 | Verify export, restore and deletion. Audit analytics, diagnostics, push and shared content for sensitive data. |
 | T11 | Exercise VoiceOver, Reduce Motion, large text, silent playback, one-handed entry and bright outdoor readability. |
 | T12 | Compare physical and study-only progression after 7, 30 and 90 days. Both users should see lasting environmental changes and be able to explain their cause. |
+| T13 | Before public launch, complete the season from a clean install. Verify Wi-Fi preloading, pause on transition to cellular without permission, decline cellular and resume on Wi-Fi. Run Download All and verify all chapters offline with valid access. Interrupt and retry chapter downloads, test storage limits and offline replay, and verify logging, progress and single reward settlement survive missing media. |
 
 ### Open decisions before detailed implementation
 
 - Validate public name and rights, audience, age range, launch regions, pricing and legal requirements for health and horror content.
-- Select engine, minimum OS, art vendors, import formats, frame compatibility, final channel count and tested asset pipeline.
-- Choose gates, XP curve, class effects, caps, condition definition, grace rules, ads policy, energy scope, milestone cadence and ending.
-- Determine day-one catalog and content volume, release calendar, exact free boundary, character ownership after subscriptions and content production budget.
-- Decide local-only versus account sync, encrypted recovery, deletion retention, observability and which permissions deliver actual user benefit.
-- Validate use of the navigation bar, onboarding length, preview order, paywall timing, typography, palette and non-gym usability.
+- Select engine, minimum OS, art vendors, import formats, frame compatibility, regional deformation bounds and tested asset pipeline.
+- Choose gates, XP curve, class effects, caps, condition definition, grace rules, ads policy, energy tuning, milestone cadence and ending.
+- Determine day-one catalog and content volume, release calendar, post-expiry presentation, character ownership after subscriptions and content production budget.
+- Decide key management implementation, deletion retention, observability and which permissions deliver actual user benefit.
+- Validate dock and sheet interactions, onboarding length, preview order, paywall timing, typography, palette and non-gym usability.
 
 <a id="history"></a>
 ## 11. Decision history and future scope
@@ -542,7 +622,7 @@ Adapt the original 12-person concept test, 15-person two-week manual trial and a
 | Three tabs and a four-milestone lifting story | Replaced by full-screen rooftop, sheets and a 90-day narrative. Historical mirror and photos remain optional. |
 | Paid franchise characters and pop-culture skins | Use original IP or documented licenses. |
 | Daily calorie-driven body size and long-term punishment | Neutral optional food logs and recoverable condition. Preserve mastery. |
-| Every mission charged energy | Later proposal limits energy to repeatable content. Confirm before shipping. |
+| Every mission charged energy | D41 limits energy costs to optional expeditions and side missions. |
 | Character death or checkpoint resets | Explicitly rejected. Narrative consequences only. |
 | Free roaming, unrestricted furniture placement, live controls | Scene-based encounters and selected anchor points. |
 | Conversational AI and companion from day one | Prewritten event lines and earned companion. |
@@ -556,6 +636,41 @@ Adapt the original 12-person concept test, 15-person two-week manual trial and a
 | Version | Change |
 |---|---|
 | 1.0 | Consolidated discovery through final choices A, B then C later, C at 90 days, B fixed placements and D then C for the supernatural reveal. Visual concept work has not started. |
+| 1.1 | 19 December 2026 · Nixon Paul chose progressive combination D with reclaimed-city B dominant over an unspecified visual balance. Preserve grounded early mystery across Home, missions, lighting and survivor effects. Check the first chapter still reads as reclaimed urban life without effects. No save migration. |
+| 1.2 | 20 December 2026 · Nixon Paul selected A/D/D/D for origin, city, population and power ceiling and prioritized lightweight tracking over extended setup. D20–24 replace open directions. Check first-action time, chapter continuity and avatar swaps. No saves to migrate. |
+| 1.3 | 20 December 2026 · Nixon Paul chose B to balance consequences with a manageable return. D25 settles the previously open cap and affected balances. Check XP, stats and S70–72 at maximum loss and recovery. No saves to migrate. |
+| 1.4 | 20 December 2026 · Nixon Paul chose hybrid XP over a single reward source to balance consistency and effort. Test general XP and skill growth across study, training and routine-only plans. No saves to migrate. |
+| 1.5 | 20 December 2026 · Nixon Paul chose five-level checkpoints to preserve milestones while allowing meaningful deterioration. Check level 4, 5, 28 and 30 against the XP cap, recovery and earned chapter access. No saves to migrate. |
+| 1.6 | 20 December 2026 · Nixon Paul chose seven attributes with subskills for depth without crowding the overview. Verify S50–51 and S127 for training and study. No saves to migrate. |
+| 1.7 | 20 December 2026 · Nixon Paul chose earned classes and manual switching over automatic reassignment for lasting rewards and flexibility. Test switching after absence and avatar changes, plus class-free story completion. No saves to migrate. |
+| 1.8 | 20 December 2026 · Nixon Paul chose all seven launch classes for broad specialization. Check all seven in the picker, verify unlock paths and cost the animation and outfit fit passes. No saves to migrate. |
+| 1.9 | 20 December 2026 · Nixon Paul chose hybrid class benefits to make specialization consequential while preserving equal progression. Test class-free completion, switching and duplicate rewards. No saves to migrate. |
+| 1.10 | 20 December 2026 · Nixon Paul chose hybrid unlocks to make sustained effort culminate in a recognizable class milestone. Check schedule fairness, replay safety and all seven awakening events. No saves to migrate. |
+| 1.11 | 20 December 2026 · Nixon Paul chose Essential over detailed or advanced customization to control clothing and animation costs. Validate shared poses and garment fit across both frames and starting builds before expanding presets. No saves to migrate. |
+| 1.12 | 20 December 2026 · Nixon Paul chose six regions to keep exercise-specific growth legible and clothing work manageable. Check S51, movement mappings and combined garment deformation on both frames. No saves to migrate. |
+| 1.13 | 20 December 2026 · Nixon Paul chose six milestones with smooth transitions for readable gradual growth. Check S51 comparisons, intermediate poses and clothing fit across both frames. No saves to migrate. |
+| 1.14 | 20 December 2026 · Nixon Paul chose all four layers for visible progress beyond physical training. Compare study-only and training histories on S52 and S68, including with effects disabled. No saves to migrate. |
+| 1.15 | 20 December 2026 · Nixon Paul chose hybrid housing for visible progress and player choice. Verify that study-only players can reach every housing tier without spending on optional furnishings. No saves to migrate. |
+| 1.16 | 20 December 2026 · Nixon Paul chose Stage 4 to deliver a substantial first-season transformation while retaining later aspirations. Check four matched Home views and verify the finale grants the apartment on every path. No saves to migrate. |
+| 1.17 | 20 December 2026 · Nixon Paul chose a cinematic hybrid to support station inspection without complicating navigation. Test S10 and S13–14 across all four housing stages with motion enabled and reduced. No saves to migrate. |
+| 1.18 | 20 December 2026 · Nixon Paul chose progressive access to all twelve stations to keep the initial roof simple. Check S10–14 and S103 for direct logging, unlocks and rescue timing. No saves to migrate. |
+| 1.19 | 20 December 2026 · Nixon Paul chose three resources to keep crafting simple. Verify S55–63 with zero energy and no optional purchases. Check that every main mission remains reachable. No saves to migrate. |
+| 1.20 | 20 December 2026 · Nixon Paul chose activity-linked expeditions to reward follow-through without extra waiting. Test S61–63 with a manual habit, workout and focus timer, including duplicate completion. No saves to migrate. |
+| 1.21 | 20 December 2026 · Nixon Paul chose smart assignment to preserve fast logging and control over energy. Verify S10 and S61–63 before and after completion, including dismissal and retries. No saves to migrate. |
+| 1.22 | 20 December 2026 · Nixon Paul replaced ongoing free access and the proposed annual offer with a seven-day trial, monthly Premium and all-season Lifetime. Check trial expiry, renewal, restore and future-season access. No existing subscribers to migrate. |
+| 1.23 | 20 December 2026 · Nixon Paul revised D44 from Lifetime to annual access and chose D45 for low-friction setup. Verify no day-eight charge, explicit purchase, mid-term season release and entitlement expiry on S76–78 and S132. No live purchases to migrate. |
+| 1.24 | 20 December 2026 · Nixon Paul limited the proposed indefinite freeze to 30 days so prolonged absence carries ordinary consequences. Verify S132 at expiry, day 30, day 31 and renewal. No saves to migrate. |
+| 1.25 | 20 December 2026 · Nixon Paul combined accelerated progression with previews to build interest before conversion. Check first-week comprehension, conversion and week-two engagement after normal pacing resumes. No saves to migrate. |
+| 1.26 | 20 December 2026 · Nixon Paul chose faster introductory milestones to sustain interest without an XP drop after purchase. Check early conversion, low-frequency plans and unfinished chapter resumption. No saves to migrate. |
+| 1.27 | 20 December 2026 · Nixon Paul selected India option C over earlier illustrative prices. Verify S76–78 totals and savings. International tests remain separate. No live products to migrate. |
+| 1.28 | 20 December 2026 · Nixon Paul selected optional cosmetic sales and US$4.99/$29.99 over the higher US proposal. Preserve gameplay parity. Verify S73–78 pricing and cosmetic restoration after expiry. No live products to migrate. |
+| 1.29 | 20 December 2026 · Nixon Paul chose full Season One readiness with progressive downloads over a month-one launch to reduce initial download size and prevent content gaps. Replaces D17’s staged release option. Test all packs and offline fallbacks before release. No saves to migrate. |
+| 1.30 | 20 December 2026 · Nixon Paul chose smart downloads to limit interruptions and respect data usage. Test network transitions, declined cellular access and full-season offline availability. No saves to migrate. |
+| 1.31 | 20 December 2026 · Nixon Paul selected optional backup with Apple and Google for low-friction onboarding and migration. Test both providers, guest continuity, restore conflicts and deletion. No existing accounts to migrate. |
+| 1.32 | 20 December 2026 · Nixon Paul chose selective encrypted backup for recovery and privacy. Verify category exclusions, migration without source logs and no duplicate rewards on restoration. No existing backups to migrate. |
+| 1.33 | 20 December 2026 · Nixon Paul selected service-managed keys to simplify device replacement. Verify both providers, wrong-account handling, missing backups and preservation of local data. No existing backups to migrate. |
+| 1.34 | 20 December 2026 · Nixon Paul chose adaptive navigation to preserve rooftop immersion and fast logging. Test S10–13, workout and focus controls, scene exits and return paths. No saves to migrate. |
+| 1.35 | 20 December 2026 · Nixon Paul selected adaptive Home with balanced default for easy logging and a visible rooftop. Check S10 at phone size and verify session controls take priority. No saves to migrate. |
 
 <a id="archive"></a>
 ## Appendix A. Original research and superseded planning record

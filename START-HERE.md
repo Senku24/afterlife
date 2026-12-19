@@ -2,11 +2,13 @@
 
 **Checkpoint** — iPhone Life RPG in preproduction. V1 is the intended product release. V2 denotes a second visual study. No iOS application, production 3D assets, working backend or user-test results accompany this handoff.
 
+See [toolkit.md](toolkit.md) for local skills and MCP availability. D19 confirms a grounded opening, a reclaimed city as the dominant identity and subtle supernatural signs.
+
 ## Paste this into a new chat
 
-> Continue AFTERLIGHT as my critical product, game design and iOS architecture partner. Read START-HERE and the decision register before making recommendations. If you received only AFTERLIGHT-Context.md, the same material is embedded there. Treat the latest owner directions and D01–D18 as binding. Identify assumptions explicitly. Keep the conversation practical, challenge weak ideas, and avoid repeating choices I already made. Stay in design review until I explicitly request implementation.
+> Continue AFTERLIGHT as my critical product, game design and iOS architecture partner. Read START-HERE and the decision register before making recommendations. If you received only AFTERLIGHT-Context.md, the same material is embedded there. Treat the latest owner directions and D01–D58 as binding. Identify assumptions explicitly. Keep the conversation practical, challenge weak ideas, and avoid repeating choices I already made. Stay in design review until I explicitly request implementation.
 >
-> Start with the rooftop and the first week. Walk a student who never trains and a lifter through the same story milestone. Show the real action, the exact feedback, the visible change to the survivor and rooftop, and the next available mission route. Reference the relevant screen IDs. Flag any missing states and propose one concrete improvement per path. Distinguish what you actually inspected from what was described. Ask only questions that materially affect the next design decision.
+> Continue from ASSET-BRIEF.md. Group only essential questions and handle routine design decisions autonomously. Start with R01 after owner direction. No app coding yet.
 
 ## Transfer instructions
 
@@ -23,7 +25,7 @@ The original product header and history predate the concept art. Visual explorat
 
 ## Evidence and decisions
 
-1. Apply newer explicit owner choices first. Preserve D01–D18 unless explicitly changed. Read sections 2–11 for reasoning and proposals.
+1. Apply newer explicit owner choices first. Preserve D01–D58 unless explicitly changed. Read sections 2–11 for reasoning and proposals.
 2. DESIGN.md and the atlas illustrate the second study. The 90 states are independent examples across 30 flows. They do not form one continuous account record. A linked PDF index navigates pages. Buttons inside the phone pictures are static.
 3. Historical inspiration, Setborne research and the first six concepts are evidence of exploration. Exclude gym-only gates, franchise likenesses, permanent stat loss, calorie-driven appearance penalties, mandatory ads, free roaming and V1 PvP from the working baseline. Recovery ads remain an open idea. The proposed default is off.
 4. Verify dated claims, public name availability, pricing, market data, platform rules and asset rights before commercial use. Preserve the research distinctions between public evidence, inference and unavailable private community discussions.
@@ -35,10 +37,10 @@ The original product header and history predate the concept art. Visual explorat
 | Is progress readable without a gym? | Same story, different approaches | Compare a week of study with a week of training. Require a persistent visual reward for each. |
 | Can Home stay immersive and fast? | Elevated wide shot with a compact sheet | Compare S10–12 with S13–15. Show where a player taps if the scene is still loading. |
 | Does the survivor visibly grow? | Ordinary base, optional regional changes and a study path | Produce an intermediate stage with the same camera, face and clothes. Separate posture from muscle changes. |
-| Is the story achievable? | Roughly 90 days across smaller chapters | Decide the launch chapter budget. Evaluate S55–60 against section 6 including single-track fallback, locked routes and failure. |
+| Is the story achievable? | Roughly 90 days across smaller chapters | Budget the full season and verify chapter downloads. Evaluate S55–60 against section 6 including single-track fallback, locked routes and failure. |
 | Can users trust logging? | Manual fallback and optional Apple Health | Check S28–39 and S88–90. A correction or retried import must never double credit. Test timer recovery independently. |
-| What does absence cost? | Temporary condition and twice-speed recovery | Set grace, pause and cap rules. Protect records, mastery and companions. |
-| What can people buy? | Optional cosmetics and subscription hypothesis | S73–78 prices are examples. Clarify access after expiry and distinguish purchase restore from journal recovery. |
+| What does absence cost? | Up to 25% of current stats and active XP, 2× recovery | Set grace, timing and pause rules. Protect records, mastery and companions. |
+| What can people buy? | Seven days free without payment authorization, then monthly or annual Premium | Study 02 prices are examples. Apply D46 and distinguish purchase restore from journal recovery. |
 | What is feasible on iPhone? | SwiftUI, RealityKit, SQLite/GRDB and deterministic local rules proposed | Once authorized, test a clothed, shape-changing rig, a single rooftop and a logger on the oldest candidate device before ordering more art. |
 
 ## Files and scope
